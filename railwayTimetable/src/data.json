@@ -1,0 +1,126 @@
+{
+  "trains": [
+    {
+      "id": "T001",
+      "name": "Express Line 1",
+      "arrival": "04:00",
+      "departure": "04:20",
+      "arrivalMinutes": 240,
+      "departureMinutes": 260,
+      "platform": 1
+    },
+    {
+      "id": "T002",
+      "name": "Intercity A",
+      "arrival": "04:10",
+      "departure": "04:35",
+      "arrivalMinutes": 250,
+      "departureMinutes": 275,
+      "platform": 2
+    },
+    {
+      "id": "T003",
+      "name": "Metro Rapid 1",
+      "arrival": "04:25",
+      "departure": "04:50",
+      "arrivalMinutes": 265,
+      "departureMinutes": 290,
+      "platform": 3
+    },
+    {
+      "id": "T004",
+      "name": "Local Shuttle 1",
+      "arrival": "04:40",
+      "departure": "05:05",
+      "arrivalMinutes": 280,
+      "departureMinutes": 305,
+      "platform": 1
+    },
+    {
+      "id": "T005",
+      "name": "Superfast Express 1",
+      "arrival": "04:55",
+      "departure": "05:30",
+      "arrivalMinutes": 295,
+      "departureMinutes": 330,
+      "platform": 2
+    },
+    {
+      "id": "T006",
+      "name": "Express Line 2",
+      "arrival": "05:10",
+      "departure": "05:40",
+      "arrivalMinutes": 310,
+      "departureMinutes": 340,
+      "platform": 1
+    },
+    {
+      "id": "T007",
+      "name": "City Local 2",
+      "arrival": "05:20",
+      "departure": "05:55",
+      "arrivalMinutes": 320,
+      "departureMinutes": 355,
+      "platform": 2
+    },
+    {
+      "id": "T008",
+      "name": "Intercity B",
+      "arrival": "05:35",
+      "departure": "06:00",
+      "arrivalMinutes": 335,
+      "departureMinutes": 360,
+      "platform": 3
+    },
+    {
+      "id": "T009",
+      "name": "Metro Rapid 2",
+      "arrival": "05:45",
+      "departure": "06:20",
+      "arrivalMinutes": 345,
+      "departureMinutes": 380,
+      "platform": 1
+    },
+    {
+      "id": "T010",
+      "name": "Shuttle Service 2",
+      "arrival": "06:00",
+      "departure": "06:35",
+      "arrivalMinutes": 360,
+      "departureMinutes": 395,
+      "platform": 2
+    },
+    {
+      "id": "T011",
+      "name": "Express Line 3",
+      "arrival": "06:15",
+      "departure": "06:45",
+      "arrivalMinutes": 375,
+      "departureMinutes": 405,
+      "platform": 3
+    },
+    {
+      "id": "T012",
+      "name": "Superfast Express 2",
+      "arrival": "06:25",
+      "departure": "06:55",
+      "arrivalMinutes": 385,
+      "departureMinutes": 415,
+      "platform": 4
+    },
+    {
+      "id": "T013",
+      "name": "Intercity C",
+      "arrival": "06:40",
+      "departure": "07:10",
+      "arrivalMinutes": 400,
+      "departureMinutes": 430,
+      "platform": 2
+    }
+   
+  ],
+  "settings": {
+    "stationName": "AI Smart Railway Station",
+    "totalPlatforms": 4
+  }
+}
